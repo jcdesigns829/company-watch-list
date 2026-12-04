@@ -1,6 +1,6 @@
 # Company Watch List
 
-A tracker of every company Jack applied to, whether they are hiring, and the direct link to the listing. Live site: https://jcdesigns829.github.io/company-watch-list/
+A tracker of every company Jack applied to, whether they are hiring, and the direct link to the listing. Live site: https://company-watch-list.netlify.app (older copy: https://jcdesigns829.github.io/company-watch-list/)
 
 ## Folder map
 
