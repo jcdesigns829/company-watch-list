@@ -1,0 +1,43 @@
+/* COMPONENTS: theme button, tabs, stat tiles, search bar, note, table, pills, link buttons. */
+
+/* theme toggle */
+.theme{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-md);padding:6px 12px;color:var(--ink)}
+
+/* tabs */
+.tabs{display:flex;gap:6px;margin:22px 0 14px}
+.tab{border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:8px 16px;border-radius:var(--radius-md);font-weight:600}
+.tab.on{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+
+/* status tiles */
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-bottom:14px}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg);padding:12px 14px;text-align:left;color:var(--ink)}
+.tile.on{outline:2px solid var(--accent)}
+.tile b{display:block;font:500 26px var(--font-mono)}
+.tile span{font-size:13px;color:var(--muted)}
+
+/* search and filter bar */
+.bar{display:flex;gap:10px;margin-bottom:12px;flex-wrap:wrap}
+
+/* note box */
+.note{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:var(--radius-md);padding:10px 14px;margin-bottom:14px;color:var(--muted);font-size:13.5px}
+
+/* table */
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg);overflow:hidden}
+th{font:600 12px var(--font-display);text-transform:uppercase;letter-spacing:.05em;color:var(--muted);text-align:left;padding:10px 12px;border-bottom:1px solid var(--line)}
+td{padding:12px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+.co{font:700 15px var(--font-display)}
+.done td{opacity:.55}
+.empty{padding:30px;text-align:center;color:var(--muted);background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg)}
+
+/* status pills */
+.pill{display:inline-block;font:600 12px var(--font-body);padding:3px 10px;border-radius:var(--radius-pill);white-space:nowrap}
+.hiring{background:var(--hiring-bg);color:var(--hiring)}
+.watch{background:var(--watch-bg);color:var(--watch)}
+.evergreen,.rolling{background:var(--ever-bg);color:var(--ever)}
+.none{background:var(--none-bg);color:var(--none)}
+.check{background:var(--check-bg);color:var(--check)}
+
+/* link buttons */
+.go{display:inline-block;background:var(--accent);color:var(--on-accent);text-decoration:none;font-weight:600;font-size:13px;padding:5px 11px;border-radius:var(--radius-sm);margin:0 6px 4px 0}
+.go.alt{background:transparent;color:var(--accent);border:1px solid var(--line)}

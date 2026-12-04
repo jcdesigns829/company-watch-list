@@ -1,0 +1,17 @@
+/* BASE: reset, page frame, header, headings, links, form fields. */
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 var(--font-body)}
+.wrap{max-width:1180px;margin:0 auto;padding:28px 20px 60px}
+
+header{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+h1{font:800 28px/1.1 var(--font-display);margin:0 0 6px}
+.sub{color:var(--muted);margin:0;max-width:640px}
+.mono{font-family:var(--font-mono)}
+.small{font-size:13px;color:var(--muted)}
+
+button{font:inherit;cursor:pointer}
+a{color:var(--accent)}
+
+select{padding:9px 12px;border:1px solid var(--line);border-radius:var(--radius-md);background:var(--surface);color:var(--ink);font:inherit}
+input[type=search]{flex:1;min-width:200px;padding:9px 12px;border:1px solid var(--line);border-radius:var(--radius-md);background:var(--surface);color:var(--ink);font:inherit}

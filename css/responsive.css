@@ -1,0 +1,7 @@
+/* RESPONSIVE: phone layout turns table rows into stacked cards. */
+@media(max-width:760px){
+  thead{display:none}
+  table,tbody,tr,td{display:block}
+  tr{border-bottom:1px solid var(--line);padding:8px 0}
+  td{border:0;padding:4px 12px}
+}

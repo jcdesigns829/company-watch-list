@@ -1,0 +1,48 @@
+/* DESIGN TOKENS. Change colors, fonts, radii and spacing here first.
+   Everything else reads from these variables. */
+
+:root{
+  /* type */
+  --font-display:'Archivo',sans-serif;
+  --font-body:'Public Sans',system-ui,sans-serif;
+  --font-mono:'IBM Plex Mono',monospace;
+
+  /* shape */
+  --radius-sm:7px;
+  --radius-md:8px;
+  --radius-lg:10px;
+  --radius-pill:99px;
+
+  /* LIGHT theme */
+  --bg:#F4F6F5;--surface:#fff;--ink:#16211D;--muted:#5B6A64;--line:#DDE3E0;--accent:#2B4C7E;
+  --on-accent:#fff;
+  --hiring:#1E7A4F;--hiring-bg:#E3F3EA;
+  --watch:#8A6A00;--watch-bg:#FBF1D3;
+  --ever:#2B4C7E;--ever-bg:#E4ECF7;
+  --none:#6B7570;--none-bg:#ECEFED;
+  --check:#9A3B2E;--check-bg:#F8E5E1;
+}
+
+/* DARK theme, automatic (follows the device) */
+@media(prefers-color-scheme:dark){
+  :root:not([data-theme=light]){
+    --bg:#101514;--surface:#18201E;--ink:#E7EEEB;--muted:#9AA9A3;--line:#2A3532;--accent:#8FB1E8;
+    --on-accent:#101514;
+    --hiring:#6FD3A0;--hiring-bg:#16382A;
+    --watch:#E8C45A;--watch-bg:#3A3112;
+    --ever:#8FB1E8;--ever-bg:#1C2B44;
+    --none:#A5B0AB;--none-bg:#232C29;
+    --check:#F0A396;--check-bg:#3D1F1A;
+  }
+}
+
+/* DARK theme, forced by the Theme button */
+[data-theme=dark]{
+  --bg:#101514;--surface:#18201E;--ink:#E7EEEB;--muted:#9AA9A3;--line:#2A3532;--accent:#8FB1E8;
+  --on-accent:#101514;
+  --hiring:#6FD3A0;--hiring-bg:#16382A;
+  --watch:#E8C45A;--watch-bg:#3A3112;
+  --ever:#8FB1E8;--ever-bg:#1C2B44;
+  --none:#A5B0AB;--none-bg:#232C29;
+  --check:#F0A396;--check-bg:#3D1F1A;
+}
